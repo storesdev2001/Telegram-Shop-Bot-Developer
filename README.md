@@ -1,4 +1,4 @@
-##👋 Salut! Sunt dezvoltator Telegram Bots & Mini Apps
+  ##👋 Salut! Sunt dezvoltator Telegram Bots & Mini Apps
 
 🚀 Construiesc soluții digitale în ecosistemul Telegram, specializate în automatizare, comerț electronic și aplicații web interactive.
 
